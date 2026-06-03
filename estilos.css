@@ -1,0 +1,281 @@
+@charset "UTF-8";
+/* CSS GENERAL */
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    line-height: 1.6;
+    background-color: #FFFAF3;
+    color: #785536;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* CSS HEADER */
+header {
+    background-color: #FFFAF3;
+    padding: 15px 0;
+    border-bottom: 1px solid #AD7C51;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.logo img {
+    height: 60px;
+    width: auto;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.logo img:hover {
+    transform: scale(1.05);
+}
+
+.search-bar input {
+    padding: 8px 15px;
+    border: 1px solid #AD7C51;
+    border-radius: 20px;
+    font-family: sans-serif;
+    color: #785536;
+    background-color: transparent;
+    outline: none;
+    transition: box-shadow 0.3s ease;
+}
+
+.search-bar input:focus {
+    box-shadow: 0 0 5px rgba(173, 124, 81, 0.5);
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+nav a {
+    color: #785536;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #AD7C51;
+}
+
+/* CSS HERO */
+.hero {
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 5%;
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+.hero-content h1 {
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+    color: #785536;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+}
+
+.cta {
+    background-color: #785536;
+    color: #FFFAF3;
+    padding: 12px 30px;
+    font-weight: 600;
+    border-radius: 5px;
+    display: inline-block;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.cta:hover {
+    background-color: #AD7C51;
+    transform: translateY(-2px);
+}
+
+/* CSS TARJETAS */
+.cards {
+    padding: 60px 0;
+    text-align: center;
+    border-top: 1px solid #AD7C51;
+    border-bottom: 1px solid #AD7C51;
+}
+
+.cards h2 {
+    margin-bottom: 40px;
+    font-size: 1.8rem;
+    color: #785536;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.card {
+    background-color: #FFFAF3;
+    padding: 20px;
+    text-align: center;
+    border: 2px solid #AD7C51;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(120, 85, 54, 0.15);
+}
+
+.product-image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.card img {
+    max-width: 100%;
+    max-height: 100%;
+    display: block;
+}
+
+.card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #785536;
+}
+
+.card .precio {
+    font-weight: 700;
+    color: #785536;
+}
+
+/* CSS HISTORIA */
+.content {
+    padding: 60px 0;
+    background-color: rgba(173, 124, 81, 0.1);
+}
+
+.nosotros-layout {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.nosotros-img img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 10px;
+}
+
+.nosotros-texto h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: #785536;
+}
+
+.nosotros-texto p {
+    font-size: 1.1rem;
+    color: #785536;
+}
+
+/* CSS FOOTER */
+footer {
+    background-color: #FFFAF3;
+    padding: 50px 0 20px 0;
+    color: #785536;
+    border-top: 1px solid #AD7C51;
+}
+
+.footer-layout {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.contacto-columna h3, .mapa-columna p {
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+address {
+    font-style: normal;
+    line-height: 1.8;
+}
+
+.redes {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.redes a {
+    transition: transform 0.3s ease;
+    display: inline-block;
+}
+
+.redes a:hover {
+    transform: scale(1.1);
+}
+
+.redes img {
+    width: 30px;
+}
+
+.mapa-columna {
+    text-align: center;
+}
+
+.mapa-columna img {
+    width: 100%;
+    max-width: 300px;
+    margin: 10px 0;
+    border: 1px solid #AD7C51;
+    border-radius: 5px;
+}
